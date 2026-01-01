@@ -128,6 +128,7 @@ ul,ol{
 html{
     scroll-behavior: smooth;
 }
+
 /* back to top css */
 .backtotop{
     width: 50px;
@@ -170,7 +171,6 @@ header nav ul > li > a{
     margin: 0 5px;
     border-radius: 5px;
 }
-
 header ul li:hover a{
     background-color: #ffffff33;
     /* padding: 10px 15px; */
@@ -253,6 +253,7 @@ header nav ul li:hover .megamenu{
 header .megamenu li a:hover{
     color: var(--primary-100);
 }
+
 /* banner section css */
 .banner-bg{
     background-image: url(../img/hero-bg.jpg);
@@ -288,6 +289,7 @@ header .megamenu li a:hover{
     background-color: rgba(255, 255, 255, 0.2);
     line-height: 80px;
 }
+
 /* about us section  */
 .about-bg{
     background-image: url(../img/about-bg.jpg);
@@ -332,7 +334,6 @@ header .megamenu li a:hover{
 }
 
 /* section-title css  */
-
 .section-title h2{
     font-weight: 700;
     font-size: 32px;
@@ -402,7 +403,6 @@ header .megamenu li a:hover{
 }
 
 /* action section  */
-
 .bg-action{
     background-image: url(../img/cta-bg.jpg);
     background-attachment: fixed;
@@ -428,7 +428,6 @@ header .megamenu li a:hover{
 }
 
 /* counter section css  */
-
 .counter p span{
     font-weight: 700;
 }
@@ -487,7 +486,6 @@ header .megamenu li a:hover{
 }
 
 /* Testimonials section css  */
-
 .primary-bg{
     background-color: var(--primary-bg);
 }
@@ -595,8 +593,8 @@ header .megamenu li a:hover{
     margin: 2px;
     color: #52869d;
 }
-/* contact section css  */
 
+/* contact section css  */
 .contact-box{
     padding: 25px;
 }
